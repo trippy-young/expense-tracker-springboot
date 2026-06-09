@@ -1,0 +1,10 @@
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/.search
+.crawler
+.settings/
+.project
+.classpath
+.factorypath
+bin/
+/nbproject/
